@@ -21,4 +21,9 @@ sudo systemctl daemon-reload
 sudo systemctl enable mailpit.service
 ```
 
-# mailpit --listen 8080
+```
+sudo reboot now
+```
+```
+mailpit --listen port:8080
+```
