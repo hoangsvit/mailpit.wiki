@@ -7,7 +7,7 @@ sudo vim /etc/systemd/system/mailpit.service
 Description=Job that runs your user script
 
 [Service]
-ExecStart=mailpit
+ExecStart=mailpit --ui-tls-cert /etc/letsencrypt/live/mailpit.eplus.dev/cert.pem --ui-tls-key /etc/letsencrypt/live/mailpit.eplus.dev/privkey.pem
 Type=oneshot
 RemainAfterExit=yes
 
