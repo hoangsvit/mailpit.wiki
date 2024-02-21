@@ -7,6 +7,12 @@ sudo apt update
 sudo apt install nginx
 ```
 
+## Step 2 – Installing Mailpit
+
+```shell
+sudo bash < <(curl -sL https://raw.githubusercontent.com/axllent/mailpit/develop/install.sh)
+```
+
 
 ```shell
 sudo vim /etc/systemd/system/mailpit.service
