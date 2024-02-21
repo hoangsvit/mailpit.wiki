@@ -2,17 +2,28 @@ Welcome to the mailpit wiki!
 
 # Step 1 – Installing Nginx
 
-```shell
-sudo apt update
-sudo apt install nginx
-```
+1. Nginx
 
-## Step 2 – Installing Mailpit
+	```shell
+	sudo apt update
+	sudo apt install nginx
+	```
+
+2. Firewall
+
+	```shell
+	sudo ufw enable
+	```
+
+
+
+# Step 2 – Installing Mailpit
 
 ```shell
 sudo bash < <(curl -sL https://raw.githubusercontent.com/axllent/mailpit/develop/install.sh)
 ```
 
+# Step 3 – Installing Let’s Encrypt
 
 ```shell
 sudo vim /etc/systemd/system/mailpit.service
