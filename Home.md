@@ -1,4 +1,13 @@
 Welcome to the mailpit wiki!
+
+# Step 1 – Installing Nginx
+
+```shell
+sudo apt update
+sudo apt install nginx
+```
+
+
 ```shell
 sudo vim /etc/systemd/system/mailpit.service
 ```
