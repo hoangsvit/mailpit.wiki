@@ -53,3 +53,15 @@ sudo reboot now
 ```
 mailpit --listen port:8080
 ```
+
+***
+
+# Update mailpit
+
+```
+mailpit version -u
+```
+
+```
+systemctl restart mailpit
+```
