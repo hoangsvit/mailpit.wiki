@@ -65,3 +65,15 @@ mailpit version -u
 ```
 systemctl restart mailpit
 ```
+
+***
+
+# SSL
+
+```
+certbot renew --post-hook "systemctl reload mailpit"
+```
+
+```
+crontab -e
+```
